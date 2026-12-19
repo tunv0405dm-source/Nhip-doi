@@ -1,0 +1,8 @@
+{
+  "name": "Nhịp Đời",
+  "description": "Trò chơi mô phỏng đời sống nhân vật, các mối quan hệ xung quanh và giáo dục tài chính cá nhân từ tuổi 18 đến tuổi 70.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

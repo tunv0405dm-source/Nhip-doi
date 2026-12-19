@@ -1,0 +1,402 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    font-family: var(--font-sans);
+    background-color: #0b0d12;
+    color: #f5f2eb;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  input,
+  textarea {
+    user-select: text;
+    -webkit-user-select: text;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes gentleFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+@keyframes gentleFloatAlt {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-5px);
+  }
+}
+
+@keyframes softHop {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  45% {
+    transform: translateY(-6px) rotate(-2deg);
+  }
+  75% {
+    transform: translateY(-2px) rotate(2deg);
+  }
+}
+
+@keyframes portraitReact {
+  0% {
+    transform: scale(1);
+  }
+  38% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes gameDialogIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toastFade {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -10px);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes monthProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes leanRight {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  35%, 65% {
+    transform: translateX(7px) rotate(2.2deg) scale(1.02);
+  }
+}
+
+@keyframes leanLeft {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  35%, 65% {
+    transform: translateX(-7px) rotate(-2.2deg) scale(1.02);
+  }
+}
+
+@keyframes petNuzzle {
+  0%, 100% {
+    transform: translateY(0) scale(1) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-9px) scale(1.08) rotate(-5deg);
+  }
+  55% {
+    transform: translateY(-5px) scale(1.05) rotate(5deg);
+  }
+  80% {
+    transform: translateY(-8px) scale(1.06) rotate(-3deg);
+  }
+}
+
+@keyframes heartRise {
+  0% {
+    opacity: 0;
+    transform: translateY(8px) scale(0.6);
+  }
+  22% {
+    opacity: 1;
+    transform: translateY(-6px) scale(1.1);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-48px) scale(0.9);
+  }
+}
+
+@keyframes bubblePop {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.92);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes standBreathe {
+  0%, 100% {
+    transform: translateY(0px) scaleY(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scaleY(1.008);
+  }
+}
+
+@keyframes heroAlive {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg) scaleY(1);
+  }
+  33% {
+    transform: translateY(-3px) rotate(0.55deg) scaleY(1.01);
+  }
+  68% {
+    transform: translateY(-1.5px) rotate(-0.45deg) scaleY(1.005);
+  }
+}
+
+@keyframes partnerAlive {
+  0%, 100% {
+    transform: translateY(0px) translateX(0px) rotate(0deg) scaleY(1);
+  }
+  30% {
+    transform: translateY(-3.5px) translateX(-2px) rotate(-1.1deg) scaleY(1.012);
+  }
+  65% {
+    transform: translateY(-1.5px) translateX(1.5px) rotate(0.9deg) scaleY(1.005);
+  }
+}
+
+@keyframes heroLeanIn {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg) scale(1);
+  }
+  32%, 68% {
+    transform: translateX(10px) translateY(-3px) rotate(2.1deg) scale(1.025);
+  }
+}
+
+@keyframes partnerLeanIn {
+  0%, 100% {
+    transform: translateX(0) rotate(0deg) scale(1);
+  }
+  32%, 68% {
+    transform: translateX(-14px) translateY(-4px) rotate(-3deg) scale(1.035);
+  }
+}
+
+@keyframes coupleEmbrace {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  30% {
+    transform: translateY(-6px) scale(1.03);
+  }
+  65% {
+    transform: translateY(-3px) scale(1.015);
+  }
+}
+
+@keyframes candleGlowPulse {
+  0%, 100% {
+    opacity: 0.72;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+@keyframes sceneSlowPan {
+  0%, 100% {
+    transform: scale(1.02) translateY(0px);
+  }
+  50% {
+    transform: scale(1.065) translateY(-4px);
+  }
+}
+
+.anim-breathe {
+  transform-origin: bottom center;
+  animation: standBreathe 4.2s ease-in-out infinite;
+}
+
+.anim-hero-alive {
+  transform-origin: bottom center;
+  animation: heroAlive 5.2s ease-in-out infinite;
+}
+
+.anim-partner-alive {
+  transform-origin: bottom center;
+  animation: partnerAlive 4.6s ease-in-out infinite;
+  animation-delay: -1.3s;
+}
+
+.anim-hero-lean {
+  transform-origin: bottom center;
+  animation: heroLeanIn 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-partner-lean {
+  transform-origin: bottom center;
+  animation: partnerLeanIn 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-embrace {
+  transform-origin: bottom center;
+  animation: coupleEmbrace 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-candle-glow {
+  animation: candleGlowPulse 3.2s ease-in-out infinite;
+}
+
+.anim-scene-pan {
+  animation: sceneSlowPan 11s ease-in-out infinite;
+}
+
+.vehicle-backdrop-mask {
+  -webkit-mask-image: radial-gradient(ellipse 76% 72% at 54% 54%, #000 50%, rgba(0, 0, 0, 0.4) 76%, transparent 98%);
+  mask-image: radial-gradient(ellipse 76% 72% at 54% 54%, #000 50%, rgba(0, 0, 0, 0.4) 76%, transparent 98%);
+}
+
+.anim-float {
+  animation: gentleFloat 4s ease-in-out infinite;
+}
+
+.anim-float-alt {
+  animation: gentleFloatAlt 4.7s ease-in-out infinite;
+  animation-delay: 0.6s;
+}
+
+.anim-hop {
+  transform-origin: bottom center;
+  animation: softHop 2.8s ease-in-out infinite;
+}
+
+.anim-react {
+  animation: portraitReact 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-lean-right {
+  animation: leanRight 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-lean-left {
+  animation: leanLeft 1.15s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-nuzzle {
+  transform-origin: bottom center;
+  animation: petNuzzle 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.anim-heart-rise {
+  animation: heartRise 1.35s ease-out forwards;
+}
+
+.anim-bubble {
+  animation: bubblePop 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes sheetSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(22px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+  }
+}
+
+.anim-modal {
+  animation: gameDialogIn 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.anim-sheet {
+  animation: sheetSlideIn 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.anim-toast {
+  animation: toastFade 0.18s ease-out;
+}
+
+.game-btn {
+  transition: transform 110ms ease, background-color 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
+}
+
+.game-btn:active:not(:disabled) {
+  transform: scale(0.96);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .anim-breathe,
+  .anim-embrace,
+  .anim-float,
+  .anim-float-alt,
+  .anim-hop,
+  .anim-nuzzle,
+  .anim-react,
+  .anim-modal,
+  .anim-toast {
+    animation: none !important;
+  }
+}
+
+.thin-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(245, 242, 235, 0.18);
+  border-radius: 9999px;
+}
+
+.thin-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 242, 235, 0.3);
+}
